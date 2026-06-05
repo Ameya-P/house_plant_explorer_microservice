@@ -16,6 +16,7 @@ response = gemini_client.models.generate_content(
             Generate a list of 100 unique houseplants as a JSON array. Each object must have exactly these fields:
             - common_name: string
             - botanical_name: string  
+            - description: a one paragraph description of the plant and any associated fun facts
             - light_needs: one of "bright direct light", "bright indirect light", "medium indirect light", "low light"
             - watering_frequency: one of "drought tolerant", "low to moderate", "keep moist", "keep wet"
             - category: one of "Tropical", "Succulents", "Cacti", "Ferns", "Palms", "Carnivorous", "Flowering", "Edibles"

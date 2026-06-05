@@ -7,6 +7,7 @@ class Plant(BaseModel):
     botanical_name: str
     light_needs: Light
     watering_frequency: Water
+    description: str
     category: Category
     image_id: str
 
